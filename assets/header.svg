@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" role="img" aria-labelledby="t d">
+<title id="t">Soe Yan Naing, full-stack and AI developer</title>
+<desc id="d">Two animated flows. Vouch: a payment leaves the buyer, is held in escrow, then is released to the seller. IT Helpdesk Agent: a question goes to the manual, passes a guard, and becomes an answer.</desc>
+<style>
+text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+.name{font-size:50px;font-weight:700;fill:#F6F1E7;letter-spacing:-1px}
+.role{font-size:23px;fill:#B9C3D6}
+.proj{font-size:19px;font-weight:600;fill:#F6F1E7}
+.lab{font-size:19px;fill:#DCE3EF;text-anchor:middle}
+.line{stroke:#41506E;stroke-width:3;stroke-linecap:round}
+.node{fill:#1B2A47;stroke:#41506E;stroke-width:2}
+.coin{animation:pay 7s ease-in-out infinite}
+.lock{animation:lock 7s ease-in-out infinite}
+.sell{animation:sell 7s ease-in-out infinite}
+.q{animation:ask 7s ease-in-out infinite}
+.guard{animation:guard 7s ease-in-out infinite}
+.ans{animation:ans 7s ease-in-out infinite}
+@keyframes pay{0%,8%{transform:translateX(0);fill:#F4B73F}30%,58%{transform:translateX(220px);fill:#F4B73F}64%{transform:translateX(220px);fill:#4CC9A8}84%,100%{transform:translateX(440px);fill:#4CC9A8}}
+@keyframes lock{0%,28%{stroke:#41506E}32%,58%{stroke:#F4B73F}66%,100%{stroke:#41506E}}
+@keyframes sell{0%,82%{stroke:#41506E}88%,100%{stroke:#4CC9A8}}
+@keyframes ask{0%,5%{transform:translateX(0);fill:#7FB2FF}24%,36%{transform:translateX(146px);fill:#7FB2FF}54%,66%{transform:translateX(293px);fill:#7FB2FF}70%{transform:translateX(293px);fill:#4CC9A8}88%,100%{transform:translateX(440px);fill:#4CC9A8}}
+@keyframes guard{0%,52%{stroke:#41506E}56%,68%{stroke:#7FB2FF}76%,100%{stroke:#41506E}}
+@keyframes ans{0%,86%{stroke:#41506E}91%,100%{stroke:#4CC9A8}}
+@media (prefers-reduced-motion:reduce){.coin,.lock,.sell,.q,.guard,.ans{animation:none}.coin{transform:translateX(220px);fill:#F4B73F}.lock{stroke:#F4B73F}.q{transform:translateX(293px);fill:#7FB2FF}.guard{stroke:#7FB2FF}}
+</style>
+<rect width="800" height="380" rx="18" fill="#121D33"/>
+<text class="name" x="40" y="76">Soe Yan Naing</text>
+<text class="role" x="40" y="112">Full-stack and AI developer in Singapore</text>
+<g transform="translate(0,178)">
+<text class="proj" x="40" y="7">Vouch</text>
+<line class="line" x1="270" y1="0" x2="710" y2="0"/>
+<circle class="node" cx="270" cy="0" r="19"/><circle class="node lock" cx="490" cy="0" r="19"/><circle class="node sell" cx="710" cy="0" r="19"/>
+<circle class="coin" cx="270" cy="0" r="9" fill="#F4B73F"/>
+<text class="lab" x="270" y="47">buyer pays</text><text class="lab" x="490" y="47">held safely</text><text class="lab" x="700" y="47">seller is paid</text>
+</g>
+<g transform="translate(0,290)">
+<text class="proj" x="40" y="-4">IT Helpdesk</text><text class="proj" x="40" y="20">Agent</text>
+<line class="line" x1="270" y1="0" x2="710" y2="0"/>
+<circle class="node" cx="270" cy="0" r="19"/><circle class="node" cx="416" cy="0" r="19"/><circle class="node guard" cx="563" cy="0" r="19"/><circle class="node ans" cx="710" cy="0" r="19"/>
+<circle class="q" cx="270" cy="0" r="9" fill="#7FB2FF"/>
+<text class="lab" x="270" y="47">question</text><text class="lab" x="416" y="47">manual</text><text class="lab" x="563" y="47">fact check</text><text class="lab" x="710" y="47">answer</text>
+</g>
+</svg>
