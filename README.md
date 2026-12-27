@@ -8,7 +8,7 @@ I finished my Diploma in IT at Temasek Polytechnic in 2026, and I'm looking for 
 
 ## What I've been building
 
-### 🤝 [Vouch](https://github.com/SOEYANNAING5101/vouch)
+### [Vouch](https://github.com/SOEYANNAING5101/vouch)
 
 Escrow for deals between strangers. The buyer pays first, and the money stays in escrow until the item is delivered.
 
@@ -32,8 +32,8 @@ Answers IT questions from a support manual. If the manual doesn't have the answe
 
 ### More projects
 
-- 🎬 **[NextWatch](https://github.com/SOEYANNAING5101/next-watch)** picks a random movie when you can't decide. Built with Next.js, TypeScript and Drizzle.
-- 🏠 **[HDB Resale Price](https://github.com/SOEYANNAING5101/MLDP_HDB_SALE)** predicts HDB resale prices from about 19,000 sales. Built with Python, scikit-learn and Streamlit.
+-  **[NextWatch](https://github.com/SOEYANNAING5101/next-watch)** picks a random movie when you can't decide. Built with Next.js, TypeScript and Drizzle.
+-  **[HDB Resale Price](https://github.com/SOEYANNAING5101/MLDP_HDB_SALE)** predicts HDB resale prices from about 19,000 sales. Built with Python, scikit-learn and Streamlit.
 
 ## What I work with
 
